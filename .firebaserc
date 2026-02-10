@@ -1,0 +1,15 @@
+{
+  "projects": {
+    "default": "toufik-portfolio-d941b"
+  },
+  "targets": {
+    "toufik-portfolio-d941b": {
+      "hosting": {
+        "toufik-portfolio": [
+          "toufik-mansouri-portfolio"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}
